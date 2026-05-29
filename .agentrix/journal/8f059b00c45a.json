@@ -1,0 +1,13 @@
+{
+  "id": "8f059b00c45a",
+  "workspace": "/data/workspaces/arya232006/forage-midas",
+  "ops": [
+    {
+      "kind": "create",
+      "path": "xyz.md",
+      "before_blob_path": null,
+      "after_preview": "thank you",
+      "ts": 1780034850305
+    }
+  ]
+}
